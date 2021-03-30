@@ -7,4 +7,4 @@ After installing the plugin you can either:
 * Mute any device.
 
 ## Linux
-Linux currently only supports toggling the `Master`and 'Capture' mixers through alsamixer.
+Linux currently only supports toggling the `Master` and `Capture` mixers through alsamixer.
